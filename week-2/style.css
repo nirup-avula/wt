@@ -1,0 +1,57 @@
+/* Common styling used in all pages */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 10px;
+}
+
+/* Headings style */
+h2, h3 {
+    color: #003366;
+    text-align: center;
+}
+
+/* Navigation list */
+ul {
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin: 8px 0;
+}
+
+/* Navigation links */
+a {
+    text-decoration: none;
+    color: #0066cc;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #ff6600;
+}
+
+/* Table styling */
+table {
+    border-collapse: collapse;
+    width: 80%;
+}
+
+th {
+    background-color: #003366;
+    color: white;
+}
+
+td, th {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Footer text */
+.footer-text {
+    color: #555;
+    font-size: 14px;
+}
